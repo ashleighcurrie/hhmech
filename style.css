@@ -377,8 +377,8 @@ nav a:hover {
 /* ABOUT */
 
 .about {
-    background: #f3f3f1;
-    color: #222;
+    background: #172B36;
+    color: #ffffff;
     padding: 110px 8%;
 }
 
@@ -390,15 +390,19 @@ nav a:hover {
     font-size: clamp(42px, 6vw, 70px);
     line-height: 1;
     margin-bottom: 35px;
-    color: #222;
+    color: #ffffff;
 }
 
 .about p:not(.eyebrow) {
-    color: #555;
+    color: #D2DCE1;
     font-size: 18px;
     line-height: 1.8;
     max-width: 750px;
     margin-bottom: 18px;
+}
+
+.about .eyebrow {
+    color: #8BB9C9;
 }
 
 /* PARTS */
