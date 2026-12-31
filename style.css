@@ -234,7 +234,7 @@ nav a:hover {
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 20px;
+    padding: 0px;
     color: #9aabb3;
     letter-spacing: 2px;
     font-size: 11px;
