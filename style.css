@@ -526,6 +526,7 @@ footer a:hover {
 }
 
 
+
 /* MOBILE */
 
 .mobile-break {
@@ -559,60 +560,58 @@ footer a:hover {
         min-height: 600px;
         padding: 80px 7%;
     }
-    
+
+    .services,
+    .about,
+    .contact {
+        padding: 75px 7%;
+    }
+
+    .service-item summary {
+        gap: 16px;
+        padding: 25px 5px;
+    }
+
+    .service-title {
+        font-size: 18px;
+    }
+
+    .service-content {
+        padding: 0 10px 30px 50px;
+        font-size: 15px;
+    }
+
+    .parts {
+        grid-template-columns: 1fr;
+        padding: 75px 7%;
+        gap: 35px;
+    }
+
+    .parts-image img {
+        height: auto;
+        max-height: 420px;
+    }
+
+    .contact {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
     .form-row {
         grid-template-columns: 1fr;
         gap: 0;
     }
 
     .form-group {
-    margin-bottom: 18px;
-    }
-    
-    .service-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .service-card {
-        padding: 35px;
-        min-height: auto;
-    }
-
-    .services,
-    .parts {
-        padding: 75px 7%;
-    }
-
-    .parts {
-    grid-template-columns: 1fr;
-    gap: 40px;
-    }
-
-    .parts-image img {
-    height: auto;
-    }
-
-    .about,
-    .contact {
-        padding: 80px 7%;
-    }
-
-    .contact {
-    grid-template-columns: 1fr;
-    gap: 15px;
+        margin-bottom: 18px;
     }
 
     .contact-details {
-    flex-direction: column;
-    gap: 28px;
-    margin: 20px 0 0;
-    }
-
-    .contact-details strong {
-    margin-bottom: -7px;
+        flex-direction: column;
+        gap: 25px;
+        margin: 20px 0;
     }
 }
-
 
 @media (max-width: 500px) {
 
@@ -623,7 +622,8 @@ footer a:hover {
     nav {
         overflow-x: auto;
         justify-content: flex-start;
-        padding-bottom: 5px;
+        gap: 20px;
+        padding-bottom: 8px;
     }
 
     nav a {
@@ -639,11 +639,30 @@ footer a:hover {
     }
 
     .hero .eyebrow {
-    font-size: 10px;
-    letter-spacing: 2px;
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .services > h2 {
+        font-size: 38px;
+    }
+
+    .service-title {
+        font-size: 16px;
+        line-height: 1.4;
+    }
+
+    .service-number {
+        min-width: 25px;
+        font-size: 14px;
+    }
+
+    .service-content {
+        padding-left: 40px;
+        font-size: 14px;
     }
 
     .mobile-break {
-    display: block;
+        display: block;
     }
 }
