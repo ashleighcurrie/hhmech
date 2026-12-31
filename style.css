@@ -32,7 +32,7 @@ header {
     z-index: 1000;
     background: #ffffff;
     color: #202020;
-    min-height: 80px;
+    min-height: 90px;
     padding: 15px 6%;
     display: flex;
     align-items: center;
@@ -56,24 +56,25 @@ header {
     font-size: 34px;
     letter-spacing: 3px;
     line-height: 1;
+    font-weight: 700;
 }
 
 .logo p {
-    font-size: 10px;
-    letter-spacing: 1.5px;
-    color: #aaa;
-    margin-top: 5px;
+    font-size: 11px;
+    letter-spacing: 1.8px;
+    color: #777;
+    margin-top: 7px;
 }
 
 nav {
     display: flex;
-    gap: 28px;
+    gap: 30px;
 }
 
 nav a {
     font-size: 13px;
     font-weight: bold;
-    letter-spacing: 1px;
+    letter-spacing: 0.8px;
     color: #222;
     transition: color 0.2s;
 }
@@ -86,10 +87,11 @@ nav a:hover {
 .hero-button,
 .dark-button {
     display: inline-block;
-    padding: 13px 23px;
+    padding: 15px 25px;
     font-size: 13px;
     font-weight: bold;
     letter-spacing: 1px;
+    transition: background 0.2s ease;
 }
 
 .quote-button,
@@ -102,7 +104,6 @@ nav a:hover {
 .hero-button:hover {
     background: #0f4359;
 }
-
 
 
 /* HERO */
