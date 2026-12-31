@@ -187,7 +187,7 @@ nav a:hover {
 
 .services {
     padding: 100px 8%;
-    background: #E8ECEE;
+    background: #f3f3f1;
     color: #202020;
 }
 
@@ -377,13 +377,13 @@ nav a:hover {
 /* ABOUT */
 
 .about {
-    background: #172B36;
+    background: #f3f3f1;
     color: #ffffff;
     padding: 110px 8%;
 }
 
 .about h2 {
-    color: #ffffff;
+    color: #222;
 }
 
 .about p:not(.eyebrow) {
@@ -471,7 +471,7 @@ nav a:hover {
 
 .contact {
     padding: 100px 10%;
-    background: #145976;
+    background: #f3f3f1;
     color: #ffffff;
     display: grid;
     grid-template-columns: 1.1fr 1fr;
