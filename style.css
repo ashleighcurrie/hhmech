@@ -104,6 +104,7 @@ nav a:hover {
 }
 
 
+
 /* HERO */
 
 .hero {
@@ -140,9 +141,9 @@ nav a:hover {
     background: linear-gradient(
         90deg,
         #111 0%,
-        rgba(17, 17, 17, 0.92) 18%,
-        rgba(17, 17, 17, 0.45) 45%,
-        rgba(17, 17, 17, 0.05) 75%
+        rgba(17, 17, 17, 0.92) 20%,
+        rgba(17, 17, 17, 0.55) 50%,
+        rgba(17, 17, 17, 0.08) 85%
     );
 }
 
@@ -161,16 +162,17 @@ nav a:hover {
 }
 
 .hero h1 {
-    font-size: clamp(46px, 7vw, 82px);
-    line-height: 0.98;
-    letter-spacing: -2px;
-    margin-bottom: 30px;
+    font-size: clamp(44px, 6vw, 72px);
+    line-height: 1.02;
+    letter-spacing: -1.5px;
+    margin-bottom: 28px;
 }
 
 .hero-text {
-    max-width: 650px;
-    color: #d4d4d4;
-    font-size: 19px;
+    max-width: 620px;
+    color: #e0e0e0;
+    font-size: 18px;
+    line-height: 1.7;
     margin-bottom: 35px;
 }
 
@@ -178,6 +180,7 @@ nav a:hover {
     padding: 16px 30px;
 }
 
+/* END HERO */
 
 /* SERVICES */
 
