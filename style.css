@@ -463,7 +463,7 @@ nav a:hover {
 .contact {
     padding: 100px 10%;
     background: #f3f3f1;
-    color: #ffffff;
+    color: #202020;
     display: grid;
     grid-template-columns: 1.1fr 1fr;
     gap: 80px;
@@ -471,11 +471,11 @@ nav a:hover {
 }
 
 .contact h2 {
-    color: #ffffff;
+    color: #222;
 }
 
 .contact-content > p:not(.eyebrow) {
-    color: #E0EAF0;
+    color: #555;
 }
 
 .contact-details a {
