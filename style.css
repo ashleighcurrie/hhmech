@@ -46,9 +46,9 @@ header {
 
 .logo img {
     display: block;
-    width: 260px;
+    width: 290px;
     height: auto;
-    max-height: 85px;
+    max-height: 90px;
     object-fit: contain;
 }
 
@@ -624,6 +624,11 @@ footer a:hover {
 
     .logo h1 {
         font-size: 24px;
+    }
+
+    .logo img {
+    width: 220px;
+    max-height: 65px;
     }
 
     nav {
